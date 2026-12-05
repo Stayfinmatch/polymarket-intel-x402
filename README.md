@@ -1,6 +1,3 @@
-# polymarket-intel-x402
-Zero-key Polymarket 5m/15m intraday momentum, CLOB orderbook slippage &amp; Kalshi cross-exchange arbitrage API for AI agents (x402 USDC on Base, from $0.005/call)
-
 # Polymarket 5m/15m Alpha, CLOB Slippage & Kalshi Arbitrage API (x402)
 
 Zero-API-key, pay-per-request prediction market intelligence for autonomous trading bots and AI agents (**Claude Code**, **Cursor**, **OpenClaw**, **Coinbase AgentKit**). Powered by **x402 v2 (USDC on Base)** — no accounts, no subscriptions, no rate-limit keys.
@@ -23,10 +20,22 @@ Zero-API-key, pay-per-request prediction market intelligence for autonomous trad
 
 ```bash
 # 1. Scan 5-minute flash probability spikes ($0.005)
-npx awal@latest x402 pay "[https://polymarket-intel-x402.injured187.workers.dev/v1/polymarket/alpha-movers?sortBy=momentum5m&limit=10](https://polymarket-intel-x402.injured187.workers.dev/v1/polymarket/alpha-movers?sortBy=momentum5m&limit=10)"
+npx awal@latest x402 pay "https://polymarket-intel-x402.injured187.workers.dev/v1/polymarket/alpha-movers?sortBy=momentum5m&limit=10"
 
 # 2. Inspect L2 orderbook walls & $500/$2,500 slippage ($0.005)
-npx awal@latest x402 pay "[https://polymarket-intel-x402.injured187.workers.dev/v1/polymarket/orderbook-edge?query=bitcoin](https://polymarket-intel-x402.injured187.workers.dev/v1/polymarket/orderbook-edge?query=bitcoin)"
+npx awal@latest x402 pay "https://polymarket-intel-x402.injured187.workers.dev/v1/polymarket/orderbook-edge?query=bitcoin"
 
 # 3. Scan Polymarket vs Kalshi arbitrage spreads ($0.01)
-npx awal@latest x402 pay "[https://polymarket-intel-x402.injured187.workers.dev/v1/prediction-markets/arbitrage?minEdgePct=1.5](https://polymarket-intel-x402.injured187.workers.dev/v1/prediction-markets/arbitrage?minEdgePct=1.5)"
+npx awal@latest x402 pay "https://polymarket-intel-x402.injured187.workers.dev/v1/prediction-markets/arbitrage?minEdgePct=1.5"
+```
+
+## Install as an AI Agent Skill (Claude Code, Cursor, Codex, OpenClaw)
+
+```bash
+npx skills add Stayfinmatch/polymarket-intel-x402
+```
+
+## More Data Tools by SK Data Labs
+- **25+ Zero-Proxy European & UK B2B Registry Scrapers (Apify Store):** https://apify.com/skdatalabs
+- **Full Registry Catalog:** https://stayfinmatch.github.io/european-b2b-directory-scrapers/
+g: https://stayfinmatch.github.io/european-b2b-directory-scrapers/[readme.md](https://github.com/user-attachments/files/35912909/readme.md)

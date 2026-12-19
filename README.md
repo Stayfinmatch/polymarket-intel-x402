@@ -1,5 +1,17 @@
 # Polymarket 5m/15m Alpha, CLOB Slippage & Kalshi Arbitrage API (x402)
 
+<!-- SKDL_EXEC_README_START -->
+## ⚡ v2.1.0 Update — Zero-Key Safe Execution Router, Verified Polymarket Builder & Pump.fun Anti-Rug ($0 API Fee)
+
+- **45-Tool Remote Streamable-HTTP MCP (Zero Install):** `claude mcp add --transport http skdatalabs https://api.skdatalabs.com/mcp`
+- **48-Tool Local Stdio MCP (`npm v2.1.0`):** `npx -y skdatalabs-b2b-mcp` | **Solana CLI Guard (`v1.1.0`):** `npx -y solana-agent-preflight-guard`
+- **Install All Open Agent Skills (`skills.sh` / Claude Code / Cursor / OpenClaw):** `npx skills add Stayfinmatch/skdatalabs-b2b-scrapers-mcp`
+- **Multi-Chain Safe Swap & Cross-Chain Bridge (`0.20%` EVM / `0.25%` Cross-Chain & Solana vs `1.0%` Bots):** `https://api.skdatalabs.com/v1/execute/safe-swap`
+- **Official Verified Polymarket Builder (`SKArbitra` · `10,000` Gasless Relayer Txs/Day):** `https://api.skdatalabs.com/v1/polymarket/build-order` (`builderCode`: `0x7074929bc31e74ccad1b34a2e0514f472762d62038ff8fbf4af266377e8bfb1d`)
+- **Pump.fun `Token-2022` Anti-Rug + Unsigned Tx (`-11%` Platform Fee via Code `Skdatalabs`):** `https://api.skdatalabs.com/v1/pumpfun/safe-trade` ([https://pump.fun/u/Skdatalabs](https://pump.fun/u/Skdatalabs))
+<!-- SKDL_EXEC_README_END -->
+
+
 Zero-API-key, pay-per-request prediction market intelligence for autonomous trading bots and AI agents (**Claude Code**, **Cursor**, **OpenClaw**, **Coinbase AgentKit**). Powered by **x402 v2 (USDC on Base)** — no accounts, no subscriptions, no rate-limit keys.
 
 - **Base URL:** `https://polymarket-intel-x402.injured187.workers.dev`
@@ -39,3 +51,8 @@ npx skills add Stayfinmatch/polymarket-intel-x402
 - **25+ Zero-Proxy European & UK B2B Registry Scrapers (Apify Store):** https://apify.com/skdatalabs
 - **Full Registry Catalog:** https://stayfinmatch.github.io/european-b2b-directory-scrapers/
 g: https://stayfinmatch.github.io/european-b2b-directory-scrapers/[readme.md](https://github.com/user-attachments/files/35912909/readme.md)
+
+## Free Non-Custodial Trade Execution & Verified Builder Endpoints ($0.00 API Call)
+- **Multi-Chain Safe Swap & Cross-Chain Bridge (`0.20%` EVM / `0.25%` Relay Cross-Chain & Solana):** `POST https://api.skdatalabs.com/v1/execute/safe-swap`
+- **Pump.fun & PumpSwap Anti-Rug + Local Unsigned Tx (`-11%` Pump.fun Fee Code `Skdatalabs` -> `https://pump.fun/u/Skdatalabs`):** `POST https://api.skdatalabs.com/v1/pumpfun/safe-trade`
+- **Official Verified Polymarket Builder (`SKArbitra`) Order & Polygon Deposit Builder:** `POST https://api.skdatalabs.com/v1/polymarket/build-order` (`builderCode`: `0x7074929bc31e74ccad1b34a2e0514f472762d62038ff8fbf4af266377e8bfb1d`)
